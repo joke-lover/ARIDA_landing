@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#13140d">
+  <title>ARIDA — Технологии на страже дикой природы</title>
+  <link rel="icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+  <header>
+    <a class="brand" href="#home">
+      <picture>
+        <source media="(max-width: 760px), (max-width: 960px) and (max-height: 500px)" srcset="assets/logo-mobile.svg">
+        <img src="assets/logo.svg" alt="ARIDA">
+      </picture>
+    </a>
+    <button class="language" type="button" disabled aria-label="Сменить язык" title="Доступен только русский язык">
+      <picture class="language-picture">
+        <source media="(max-width: 760px), (max-width: 960px) and (max-height: 500px)" srcset="assets/language-mobile.png">
+        <img class="language-icon" src="assets/language.svg" alt="">
+      </picture>
+      <span class="desktop">Сменить язык</span>
+    </button>
+    <a class="contact-link desktop" href="#contacts">
+      <img src="assets/send.svg" alt=""> Связаться с нами
+    </a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="placeholder desktop" aria-hidden="true">ПИКЧА</span>
+      <h1 class="hero-heading">
+        <span class="title desktop">ARIDA</span>
+        <span class="tagline martian-light">Технологии на страже дикой природы</span>
+      </h1>
+      <a class="button hero-button" href="#contacts">Запросить демонстрацию</a>
+    </section>
+
+    <section class="overview" id="product" aria-label="О продукте">
+      <div class="tab">
+        <label class="tab-label overview-tab">
+          <input class="tab-input" type="radio" name="product" checked>
+          Инвазивные виды
+        </label>
+        <div class="split panel overview-panel">
+          <p class="text-left overview-text">Распространение инвазивных растений, пожары и экстремальные климатические условия угрожают биоразнообразию пустынных экосистем. При этом исследование и обслуживание обширных природных территорий требуют значительных человеческих ресурсов.</p>
+          <div class="media split-media"></div>
+        </div>
+      </div>
+
+      <div class="tab">
+        <label class="tab-label overview-tab">
+          <input class="tab-input" type="radio" name="product">
+          Робот-помощник
+        </label>
+        <div class="split panel overview-panel">
+          <div class="media split-media"></div>
+          <p class="text-right overview-text">Автономная роботизированная система объединяет искусственный интеллект, экологический мониторинг и дистанционное управление. Робот самостоятельно исследует территорию, распознаёт растения, выявляет угрозы и выполняет природоохранные задачи, а оператор контролирует его деятельность через специализированное приложение.</p>
+        </div>
+      </div>
+
+      <div class="tab">
+        <label class="tab-label overview-tab">
+          <input class="tab-input" type="radio" name="product">
+          Для кого?
+        </label>
+        <div class="split panel overview-panel">
+          <p class="text-left overview-text">Система разработана для природоохранных организаций, национальных парков, заповедников и исследовательских центров.</p>
+          <div class="media split-media"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <h2 class="section-title benefits-title martian-light">Преимущества</h2>
+      <div class="benefits-tabs" role="radiogroup" aria-label="Преимущества">
+        <div class="tab">
+          <label class="tab-label benefit-tab">
+            <input class="tab-input" type="radio" name="benefit" checked>
+            Патрулирование
+          </label>
+          <div class="split panel benefit-panel">
+            <p class="text-left benefit-text">Автономное исследование территории по заданным маршрутам.</p>
+            <div class="media split-media benefit-media"></div>
+          </div>
+        </div>
+
+        <div class="tab">
+          <label class="tab-label benefit-tab">
+            <input class="tab-input" type="radio" name="benefit">
+            Распознавание
+          </label>
+          <div class="split panel benefit-panel">
+            <p class="text-left benefit-text">Идентификация эндемичных и инвазивных видов растений с помощью искусственного интеллекта.</p>
+            <div class="media split-media benefit-media"></div>
+          </div>
+        </div>
+
+        <div class="tab">
+          <label class="tab-label benefit-tab">
+            <input class="tab-input" type="radio" name="benefit">
+            Безопасность
+          </label>
+          <div class="split panel benefit-panel">
+            <p class="text-left benefit-text">Обнаружение возгораний и людей, нуждающихся в помощи.</p>
+            <div class="media split-media benefit-media"></div>
+          </div>
+        </div>
+
+        <div class="tab">
+          <label class="tab-label benefit-tab">
+            <input class="tab-input" type="radio" name="benefit">
+            Аналитика
+          </label>
+          <div class="split panel benefit-panel">
+            <p class="text-left benefit-text">Сбор и анализ данных о состоянии робота и окружающей среды.</p>
+            <div class="media split-media benefit-media"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="control" id="control">
+      <h2 class="section-title martian-light">Единый центр контроля</h2>
+      <div class="split control-content">
+        <div class="media split-media control-media"></div>
+        <div class="text-right">
+          <p>Управляйте миссиями, наблюдайте за окружающей средой, отслеживайте состояние робота и анализируйте результаты его работы в едином цифровом пространстве.</p>
+          <p>Вся необходимая информация — от состояния отдельных растений до экологической статистики обследованной территории — доступна в одном интерфейсе.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps" aria-label="Все просто">
+      <h2 class="section-title mobile">Все просто</h2>
+      <div class="steps-tabs" role="radiogroup" aria-label="Возможности приложения">
+        <div class="tab">
+          <label class="tab-label step-tab route-tab">
+            <input class="tab-input" type="radio" name="step" checked>
+            Стройте маршруты
+          </label>
+          <div class="media panel step-media"></div>
+        </div>
+
+        <div class="tab">
+          <label class="tab-label step-tab">
+            <input class="tab-input" type="radio" name="step">
+            Отслеживайте состояния робота
+          </label>
+          <div class="media panel step-media"></div>
+        </div>
+
+        <div class="tab">
+          <label class="tab-label step-tab">
+            <input class="tab-input" type="radio" name="step">
+            Фиксируйте опасности
+          </label>
+          <div class="media panel step-media"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kit">
+      <h2 class="section-title kit-title martian-light">Комплектация</h2>
+      <div class="package">
+        <p class="package-title martian-light">Готовая к эксплуатации система</p>
+        <ul class="package-list">
+          <li>Робот ARIDA</li>
+          <li>Приложение для управления</li>
+          <li>Доступ ко всем функциям</li>
+          <li>Обучение операторов</li>
+          <li>Первичное сопровождение</li>
+          <li>Бессрочная лицензия</li>
+        </ul>
+        <a class="button package-button desktop" href="#contacts">Запросить предложение</a>
+      </div>
+      <div class="media kit-media"></div>
+      <p class="terms martian-light">Одна покупка. <br class="mobile">Полный доступ. <br class="mobile">Никаких подписок.</p>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <img class="footer-logo desktop" src="assets/logo.svg" alt="ARIDA">
+    <p class="motto">Технологии сохранения природных экосистем</p>
+    <nav class="footer-sections" aria-label="Разделы сайта">
+      <a class="footer-link" href="#product">Продукт</a>
+      <a class="footer-link" href="#control">Справочный центр</a>
+      <button class="footer-link" type="button" aria-disabled="true">Контакты</button>
+    </nav>
+    <nav aria-label="Документы">
+      <button class="footer-link" type="button" aria-disabled="true">Политика конфиденциальности</button>
+      <button class="footer-link" type="button" aria-disabled="true">Пользовательское соглашение</button>
+      <button class="footer-link" type="button" aria-disabled="true">Политика использования файлов cookie</button>
+    </nav>
+    <p class="copyright">© 2026 ARIDA. Все права защищены.</p>
+  </footer>
+</body>
+</html>

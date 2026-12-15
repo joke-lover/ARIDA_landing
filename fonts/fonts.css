@@ -1,0 +1,48 @@
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("roboto-mono-latin.woff2") format("woff2");
+  font-weight: 100 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("roboto-mono-cyrillic.woff2") format("woff2");
+  font-weight: 100 700;
+  font-display: swap;
+  unicode-range: U+0400-045F;
+}
+
+@font-face {
+  font-family: "Martian Mono";
+  src: url("martian-mono-latin.woff2") format("woff2");
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Martian Mono";
+  src: url("martian-mono-cyrillic.woff2") format("woff2");
+  font-weight: 300;
+  font-display: swap;
+  unicode-range: U+0400-045F;
+}
+
+@font-face {
+  font-family: "Space Mono";
+  src: url("space-mono.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Flex";
+  src: url("roboto-flex-latin.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Flex";
+  src: url("roboto-flex-cyrillic.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0400-045F;
+}
